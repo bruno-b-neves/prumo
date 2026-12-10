@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1130" viewBox="0 0 390 1130">
+<rect x="0" y="0" width="390" height="1130" rx="0" fill="#F3F6F5" />
+<rect x="0" y="0" width="390" height="112" rx="0" fill="#17324D" />
+<text x="16" y="43" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Prumo</text>
+<text x="16" y="86" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#FFFFFF">Inventários</text>
+<text x="146" y="86" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF">Demonstração</text>
+<text x="16" y="160.0" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#182C2A">Conferência da papelaria</text>
+<text x="16" y="224.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">Dados fictícios. As informações ficam neste</text>
+<text x="16" y="244.3" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">navegador.</text>
+<rect x="16" y="264" width="97" height="28" rx="4" fill="#EAF1FC" />
+<text x="25" y="283" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#244F85">Em contagem</text>
+<text x="16" y="320" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">9 de 12 itens contados</text>
+<rect x="16" y="349" width="358" height="44" rx="8" fill="#0B6256" />
+<text x="32" y="377" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Ir para revisão</text>
+<text x="16" y="419" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">3 itens ainda não contados</text>
+<text x="16" y="457" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#182C2A">Buscar por SKU ou nome</text>
+<rect x="16" y="469" width="358" height="44" rx="8" fill="#FFFFFF" stroke="#718780" stroke-width="1" />
+<text x="28" y="498" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A" />
+<text x="16" y="551" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#182C2A">Exibir itens</text>
+<rect x="16" y="563" width="358" height="44" rx="8" fill="#FFFFFF" stroke="#718780" stroke-width="1" />
+<text x="28" y="592" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">Todos</text>
+<rect x="16" y="641" width="358" height="210" rx="12" fill="#FFFFFF" stroke="#DDE7E3" stroke-width="1" />
+<text x="36" y="673" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4B615D">PRU-001</text>
+<text x="36" y="703" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#182C2A">Caderno A5</text>
+<text x="36" y="731" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#182C2A">Esperado: 10</text>
+<text x="36" y="765" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#182C2A">Contado</text>
+<rect x="36" y="777" width="110" height="44" rx="8" fill="#FFFFFF" stroke="#718780" stroke-width="1" />
+<text x="48" y="806" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">8</text>
+<rect x="164" y="777" width="190" height="44" rx="8" fill="#0B6256" />
+<text x="180" y="805" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Salvar contagem</text>
+<rect x="16" y="875" width="358" height="210" rx="12" fill="#FFFFFF" stroke="#DDE7E3" stroke-width="1" />
+<text x="36" y="907" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4B615D">PRU-002</text>
+<text x="36" y="937" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#182C2A">Caneta azul</text>
+<text x="36" y="965" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#182C2A">Esperado: 20</text>
+<text x="36" y="999" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#182C2A">Contado</text>
+<rect x="36" y="1011" width="110" height="44" rx="8" fill="#FFFFFF" stroke="#718780" stroke-width="1" />
+<text x="48" y="1040" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">20</text>
+<rect x="164" y="1011" width="190" height="44" rx="8" fill="#0B6256" />
+<text x="180" y="1039" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Salvar contagem</text>
+<rect x="226" y="713" width="128" height="28" rx="4" fill="#FDECEA" /><text x="235" y="732" font-size="12" font-weight="700" fill="#A52A25">Divergente</text><rect x="226" y="947" width="128" height="28" rx="4" fill="#E4F3E9" /><text x="235" y="966" font-size="12" font-weight="700" fill="#17633D">Conferido</text></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1130" viewBox="0 0 390 1130">
+<rect x="0" y="0" width="390" height="1130" rx="0" fill="#F3F6F5" />
+<rect x="0" y="0" width="390" height="112" rx="0" fill="#17324D" />
+<text x="16" y="43" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Prumo</text>
+<text x="16" y="86" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#FFFFFF">Inventários</text>
+<text x="146" y="86" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF">Demonstração</text>
+<text x="16" y="160.0" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#182C2A">Revisar divergências</text>
+<text x="16" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">Dados fictícios. As informações ficam neste</text>
+<text x="16" y="218.3" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">navegador.</text>
+<rect x="16" y="238" width="90" height="28" rx="4" fill="#FFF3CC" />
+<text x="25" y="257" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#775400">Em revisão</text>
+<text x="16" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">12 de 12 contados. Dois itens exigem</text>
+<text x="16" y="317.2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">confirmação.</text>
+<rect x="16" y="342" width="358" height="400" rx="12" fill="#FFFFFF" stroke="#DDE7E3" stroke-width="1" />
+<text x="36" y="376" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#182C2A">PRU-001 / Caderno A5</text>
+<text x="36" y="412" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">Esperado 10  /  Inicial 8</text>
+<text x="36" y="457" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#182C2A">Recontagem</text>
+<rect x="36" y="469" width="318" height="44" rx="8" fill="#FFFFFF" stroke="#718780" stroke-width="1" />
+<text x="48" y="498" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">9</text>
+<rect x="36" y="538" width="90" height="28" rx="4" fill="#FDECEA" />
+<text x="45" y="557" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#A52A25">Falta de 1</text>
+<text x="36" y="600" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#182C2A">Justificativa</text>
+<rect x="36" y="612" width="318" height="44" rx="8" fill="#FFFFFF" stroke="#718780" stroke-width="1" />
+<text x="48" y="641" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">Uma unidade ausente</text>
+<text x="36" y="686" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#17633D">A diferença foi justificada.</text>
+<rect x="16" y="774" width="358" height="105" rx="12" fill="#E4F3E9" stroke="#DDE7E3" stroke-width="1" />
+<text x="36" y="809" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#182C2A">PRU-003 / Pasta verde</text>
+<text x="36" y="840.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#182C2A">Esperado 8 / Inicial 9 / Recontagem 8.</text>
+<text x="36" y="860.3" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#182C2A">Diferença resolvida.</text>
+<rect x="16" y="914" width="358" height="44" rx="8" fill="#0B6256" />
+<text x="32" y="942" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Encerrar inventário</text>
+<text x="16" y="996" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0B6256">Voltar à contagem</text>
+</svg>

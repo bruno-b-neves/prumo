@@ -1,0 +1,67 @@
+[
+  {
+    "foreground": "ink",
+    "background": "white",
+    "ratio": 14.65923233871561
+  },
+  {
+    "foreground": "muted",
+    "background": "white",
+    "ratio": 6.630647492411695
+  },
+  {
+    "foreground": "white",
+    "background": "brand",
+    "ratio": 7.2521835373785795
+  },
+  {
+    "foreground": "white",
+    "background": "brandHover",
+    "ratio": 9.892730554188267
+  },
+  {
+    "foreground": "white",
+    "background": "brandPressed",
+    "ratio": 12.326303823861657
+  },
+  {
+    "foreground": "danger",
+    "background": "dangerSoft",
+    "ratio": 6.208337379443281
+  },
+  {
+    "foreground": "warning",
+    "background": "warningSoft",
+    "ratio": 6.20607923664507
+  },
+  {
+    "foreground": "success",
+    "background": "successSoft",
+    "ratio": 6.3338553398460595
+  },
+  {
+    "foreground": "info",
+    "background": "infoSoft",
+    "ratio": 7.300768907962192
+  },
+  {
+    "foreground": "border",
+    "background": "white",
+    "ratio": 3.832512747779608
+  },
+  {
+    "foreground": "focus",
+    "background": "white",
+    "ratio": 6.321813597638671
+  },
+  {
+    "foreground": "focus",
+    "background": "canvas",
+    "ratio": 5.813587533927915
+  },
+  {
+    "foreground": "disabledText",
+    "background": "disabled",
+    "ratio": 5.174088832704316
+  }
+]

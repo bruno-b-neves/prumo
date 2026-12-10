@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1130" viewBox="0 0 390 1130">
+<rect x="0" y="0" width="390" height="1130" rx="0" fill="#F3F6F5" />
+<rect x="0" y="0" width="390" height="112" rx="0" fill="#17324D" />
+<text x="16" y="43" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Prumo</text>
+<text x="16" y="86" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#FFFFFF">Inventários</text>
+<text x="146" y="86" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF">Demonstração</text>
+<text x="16" y="160.0" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#182C2A">Novo inventário</text>
+<text x="16" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">Dados fictícios. As informações ficam neste</text>
+<text x="16" y="218.3" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">navegador.</text>
+<rect x="16" y="238" width="358" height="388" rx="12" fill="#FFFFFF" stroke="#DDE7E3" stroke-width="1" />
+<text x="40" y="280" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#182C2A">Nome da conferência</text>
+<rect x="40" y="292" width="310" height="44" rx="8" fill="#FFFFFF" stroke="#718780" stroke-width="1" />
+<text x="52" y="321" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">Papelaria - dezembro</text>
+<text x="40" y="380" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#182C2A">Conjunto de dados</text>
+<rect x="40" y="392" width="310" height="44" rx="8" fill="#F3F6F5" stroke="#718780" stroke-width="1" />
+<text x="52" y="421" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4B615D">Papelaria demonstrativa</text>
+<text x="40" y="470" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">12 produtos / quantidades fictícias</text>
+<rect x="40" y="508" width="310" height="44" rx="8" fill="#0B6256" />
+<text x="56" y="536" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Criar e começar</text>
+<text x="40" y="588" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#0B6256">Cancelar</text>
+</svg>

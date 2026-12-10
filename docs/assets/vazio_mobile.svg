@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1130" viewBox="0 0 390 1130">
+<rect x="0" y="0" width="390" height="1130" rx="0" fill="#F3F6F5" />
+<rect x="0" y="0" width="390" height="112" rx="0" fill="#17324D" />
+<text x="16" y="43" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Prumo</text>
+<text x="16" y="86" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#FFFFFF">Inventários</text>
+<text x="146" y="86" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#FFFFFF">Demonstração</text>
+<text x="16" y="160.0" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#182C2A">Inventários</text>
+<text x="16" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">Dados fictícios. As informações ficam neste</text>
+<text x="16" y="218.3" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">navegador.</text>
+<rect x="16" y="238" width="358" height="44" rx="8" fill="#0B6256" />
+<text x="32" y="266" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Novo inventário</text>
+<rect x="16" y="314" width="358" height="245" rx="12" fill="#FFFFFF" stroke="#DDE7E3" stroke-width="1" />
+<text x="36" y="356" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#182C2A">Nenhum inventário criado</text>
+<text x="36" y="396.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">Comece com os dados demonstrativos e</text>
+<text x="36" y="419.2" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#182C2A">acompanhe sua primeira conferência.</text>
+<rect x="36" y="469" width="220" height="44" rx="8" fill="#0B6256" />
+<text x="52" y="497" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Começar conferência</text>
+</svg>

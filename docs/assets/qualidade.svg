@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660">
+<rect x="0" y="0" width="1100" height="660" fill="#FFFFFF" />
+<rect x="40" y="70" width="260" height="85" rx="12" fill="#E0F0EB" stroke="#0B6256" />
+<text x="58" y="118" font-family="Arial" font-size="20" font-weight="700" fill="#182C2A">Alteração</text>
+<rect x="420" y="70" width="260" height="85" rx="12" fill="#E0F0EB" stroke="#0B6256" />
+<text x="438" y="118" font-family="Arial" font-size="20" font-weight="700" fill="#182C2A">Verificar critérios</text>
+<rect x="780" y="70" width="260" height="85" rx="12" fill="#E0F0EB" stroke="#0B6256" />
+<text x="798" y="118" font-family="Arial" font-size="20" font-weight="700" fill="#182C2A">Aceitar entrega</text>
+<rect x="420" y="390" width="260" height="85" rx="12" fill="#E0F0EB" stroke="#0B6256" />
+<text x="438" y="438" font-family="Arial" font-size="20" font-weight="700" fill="#182C2A">Corrigir desvio</text>
+<line x1="300" y1="110" x2="420" y2="110" stroke="#0B6256" stroke-width="3" />
+<line x1="408.0" y1="116.0" x2="420" y2="110" stroke="#0B6256" stroke-width="2" />
+<line x1="408.0" y1="104.0" x2="420" y2="110" stroke="#0B6256" stroke-width="2" />
+<text x="310" y="90" font-family="Arial" font-size="16" fill="#4B615D">Revisão</text>
+<line x1="680" y1="110" x2="780" y2="110" stroke="#0B6256" stroke-width="3" />
+<line x1="768.0" y1="116.0" x2="780" y2="110" stroke="#0B6256" stroke-width="2" />
+<line x1="768.0" y1="104.0" x2="780" y2="110" stroke="#0B6256" stroke-width="2" />
+<text x="690" y="90" font-family="Arial" font-size="16" fill="#4B615D">Passou</text>
+<line x1="550" y1="155" x2="550" y2="390" stroke="#0B6256" stroke-width="3" />
+<line x1="544.0" y1="378.0" x2="550" y2="390" stroke="#0B6256" stroke-width="2" />
+<line x1="556.0" y1="378.0" x2="550" y2="390" stroke="#0B6256" stroke-width="2" />
+<text x="570" y="270" font-family="Arial" font-size="16" fill="#4B615D">Falhou / bloqueou</text>
+<line x1="420" y1="432" x2="170" y2="155" stroke="#0B6256" stroke-width="3" />
+<line x1="182.49417018525168" y1="159.88832398496334" x2="170" y2="155" stroke="#0B6256" stroke-width="2" />
+<line x1="173.58584292318034" y1="167.92833053917934" x2="170" y2="155" stroke="#0B6256" stroke-width="2" />
+<text x="140" y="325" font-family="Arial" font-size="16" fill="#4B615D">Rever e repetir</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660">
+<rect x="0" y="0" width="1100" height="660" rx="0" fill="#F3F6F5" />
+<rect x="0" y="0" width="1100" height="660" rx="0" fill="#FFFFFF" />
+<rect x="80" y="70" width="260" height="90" rx="12" fill="#E0F0EB" stroke="#0B6256" stroke-width="1" />
+<text x="100" y="105.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#182C2A">View + componentes</text>
+<rect x="440" y="70" width="260" height="90" rx="12" fill="#E0F0EB" stroke="#0B6256" stroke-width="1" />
+<text x="460" y="105.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#182C2A">Store / actions</text>
+<rect x="440" y="370" width="260" height="90" rx="12" fill="#E0F0EB" stroke="#0B6256" stroke-width="1" />
+<text x="460" y="405.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#182C2A">Domínio puro</text>
+<rect x="800" y="370" width="260" height="90" rx="12" fill="#E0F0EB" stroke="#0B6256" stroke-width="1" />
+<text x="820" y="405.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#182C2A">Repositório local</text>
+<line x1="340" y1="115" x2="440" y2="115" stroke="#0B6256" stroke-width="3" />
+<text x="310" y="45" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#4B615D">Intenção</text>
+<text x="580.0" y="257.0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4B615D">Validar</text>
+<text x="770" y="190" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#4B615D">Leitura / gravação</text>
+<line x1="570" y1="160" x2="570" y2="370" stroke="#0B6256" stroke-width="3" /><line x1="700" y1="115" x2="930" y2="370" stroke="#0B6256" stroke-width="3" /><line x1="428.0" y1="121.0" x2="440.0" y2="115.0" stroke="#0B6256" stroke-width="2" /><line x1="428.0" y1="109.0" x2="440.0" y2="115.0" stroke="#0B6256" stroke-width="2" /><line x1="564.0" y1="358.0" x2="570.0" y2="370.0" stroke="#0B6256" stroke-width="2" /><line x1="576.0" y1="358.0" x2="570.0" y2="370.0" stroke="#0B6256" stroke-width="2" /><line x1="917.5073564152568" y1="365.1077759388418" x2="930.0" y2="370.0" stroke="#0B6256" stroke-width="2" /><line x1="926.4181930980807" y1="357.0705506955106" x2="930.0" y2="370.0" stroke="#0B6256" stroke-width="2" /></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660">
+<rect x="0" y="0" width="1100" height="660" fill="#FFFFFF" />
+<rect x="40" y="60" width="260" height="85" rx="12" fill="#E0F0EB" stroke="#0B6256" />
+<text x="58" y="108" font-family="Arial" font-size="20" font-weight="700" fill="#182C2A">main / base aceita</text>
+<rect x="400" y="350" width="260" height="85" rx="12" fill="#E0F0EB" stroke="#0B6256" />
+<text x="418" y="398" font-family="Arial" font-size="20" font-weight="700" fill="#182C2A">Branch da tarefa</text>
+<rect x="780" y="350" width="260" height="85" rx="12" fill="#E0F0EB" stroke="#0B6256" />
+<text x="798" y="398" font-family="Arial" font-size="20" font-weight="700" fill="#182C2A">PR / revisão</text>
+<rect x="780" y="60" width="260" height="85" rx="12" fill="#E0F0EB" stroke="#0B6256" />
+<text x="798" y="108" font-family="Arial" font-size="20" font-weight="700" fill="#182C2A">main / novo aceite</text>
+<line x1="300" y1="100" x2="780" y2="100" stroke="#0B6256" stroke-width="3" />
+<line x1="768.0" y1="106.0" x2="780" y2="100" stroke="#0B6256" stroke-width="2" />
+<line x1="768.0" y1="94.0" x2="780" y2="100" stroke="#0B6256" stroke-width="2" />
+<text x="410" y="80" font-family="Arial" font-size="16" fill="#4B615D">Histórico principal</text>
+<line x1="170" y1="145" x2="530" y2="350" stroke="#0B6256" stroke-width="3" />
+<line x1="516.603149591266" y1="349.2758459238522" x2="530" y2="350" stroke="#0B6256" stroke-width="2" />
+<line x1="522.5412130156778" y1="338.8480272273241" x2="530" y2="350" stroke="#0B6256" stroke-width="2" />
+<text x="150" y="250" font-family="Arial" font-size="16" fill="#4B615D">Criar branch</text>
+<line x1="660" y1="390" x2="780" y2="390" stroke="#0B6256" stroke-width="3" />
+<line x1="768.0" y1="396.0" x2="780" y2="390" stroke="#0B6256" stroke-width="2" />
+<line x1="768.0" y1="384.0" x2="780" y2="390" stroke="#0B6256" stroke-width="2" />
+<text x="684" y="372" font-family="Arial" font-size="16" fill="#4B615D">Enviar</text>
+<line x1="910" y1="350" x2="910" y2="145" stroke="#0B6256" stroke-width="3" />
+<line x1="916.0" y1="157.0" x2="910" y2="145" stroke="#0B6256" stroke-width="2" />
+<line x1="904.0" y1="157.0" x2="910" y2="145" stroke="#0B6256" stroke-width="2" />
+<text x="700" y="245" font-family="Arial" font-size="16" fill="#4B615D">Merge após aceite</text>
+</svg>
