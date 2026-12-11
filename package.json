@@ -9,10 +9,13 @@
     "preview": "vite preview",
     "test:unit": "vitest",
     "test:e2e": "playwright test",
-    "lint": "run-s \"lint:*\"",
-    "lint:oxlint": "oxlint . --fix",
-    "lint:eslint": "eslint . --fix --cache",
-    "format": "prettier --write --experimental-cli src/"
+    "lint": "npm run lint:check",
+    "lint:check": "run-s lint:oxlint lint:eslint",
+    "lint:oxlint": "oxlint .",
+    "lint:eslint": "eslint .",
+    "lint:fix": "oxlint . --fix && eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "pinia": "^4.1.0",
@@ -41,6 +44,6 @@
     "vue-eslint-parser": "^10.5.1"
   },
   "engines": {
-    "node": "^22.18.0 || >=24.12.0"
+    "node": "^24.24.0"
   }
 }
